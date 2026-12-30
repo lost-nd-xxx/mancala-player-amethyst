@@ -9,3 +9,7 @@ ghost/master/profile/
 shell/master/profile/
 
 _workspace/
+developer_options.txt
+md5buildignore.txt
+.gitignore
+CLAUDE.md
